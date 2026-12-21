@@ -7,7 +7,7 @@
   l.href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:wght@400;600&display=swap";
   document.head.appendChild(l);
   var st=document.createElement("style"); st.id="oq-css";
-  st.textContent="\n#oihana-quiz{\n  --ink:#231e2a; --white:#ffffff; --vanilla:#fffae8; --lime:#c9d96e;\n  --cloud:#eeeeee; --fog:#ccd9e5;\n  --R:#5cc1ee; --I:#375ba6; --A:#ef5da8; --S:#2ecc71; --E:#ff914d; --C:#fddf66;\n  font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;\n  color:var(--ink); line-height:1.5; max-width:1100px; margin:0 auto; padding:0 6px 6px 0;\n  -webkit-font-smoothing:antialiased;\n}\n#oihana-quiz *,#oihana-quiz *::before,#oihana-quiz *::after{box-sizing:border-box}\n#oihana-quiz button{font-family:inherit;cursor:pointer}\n#oihana-quiz .oq-card{background:var(--white);border:2px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 var(--ink)}\n/* header */\n#oihana-quiz .oq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--lime);color:var(--ink);padding:14px 22px;border-bottom:2px solid var(--ink)}\n#oihana-quiz .oq-title{font-size:14px;font-weight:800;letter-spacing:.08em}\n#oihana-quiz .oq-explore{margin-top:14px;padding:10px 18px;font-size:15px}\n#oihana-quiz .oq-brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.08em;font-size:20px}\n#oihana-quiz .oq-brand small{font-weight:500;letter-spacing:.08em;font-size:11px;opacity:.85;border-left:1px solid rgba(255,255,255,.4);padding-left:10px;line-height:1.25}\n#oihana-quiz .oq-head .oq-step{font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap}\n/* grid motif */\n#oihana-quiz .oq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(28px,1fr));border-bottom:2px solid var(--ink);background:var(--white)}\n#oihana-quiz .oq-grid span{aspect-ratio:1;border-right:1px solid #d5d5d5;border-bottom:1px solid #d5d5d5}\n#oihana-quiz .oq-body{padding:32px 28px 36px;background:var(--white)}\n#oihana-quiz h2{font-weight:900;font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}\n#oihana-quiz h3{font-weight:800;font-size:20px;margin:0 0 6px}\n#oihana-quiz .oq-serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif}\n#oihana-quiz p{margin:0 0 14px}\n#oihana-quiz .oq-lede{font-size:18px;max-width:60ch}\n#oihana-quiz .oq-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}\n#oihana-quiz .oq-pill{display:inline-flex;align-items:center;gap:6px;background:var(--vanilla);border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}\n#oihana-quiz .oq-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--lime);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:14px 26px;font-size:17px;font-weight:800;box-shadow:3px 3px 0 var(--ink);transition:transform .08s,box-shadow .08s;text-decoration:none}\n#oihana-quiz .oq-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}\n#oihana-quiz .oq-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}\n#oihana-quiz .oq-btn.oq-ghost{background:var(--white)}\n#oihana-quiz .oq-btn:focus-visible,#oihana-quiz .oq-opt:focus-visible{outline:3px solid var(--I);outline-offset:3px}\n/* progress */\n#oihana-quiz .oq-progress{height:10px;background:var(--cloud);border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;margin-bottom:30px}\n#oihana-quiz .oq-progress i{display:block;height:100%;background:var(--lime);transition:width .25s ease}\n#oihana-quiz .oq-q-label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.65;margin-bottom:8px}\n#oihana-quiz .oq-q{font-size:clamp(22px,4vw,30px);font-weight:800;line-height:1.25;min-height:2.6em;margin-bottom:26px}\n#oihana-quiz .oq-opts{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}\n#oihana-quiz .oq-scale-ends{display:flex;justify-content:space-between;font-size:12px;font-weight:700;opacity:.6;margin-top:8px}\n#oihana-quiz .oq-dot{width:22px;height:22px;border:2px solid var(--ink);border-radius:50%;background:var(--white)}\n#oihana-quiz .oq-opt.oq-sel .oq-dot{background:var(--ink)}\n#oihana-quiz .oq-logo{height:34px;width:auto;display:block}\n#oihana-quiz .oq-paths{display:grid;gap:14px;margin:16px 0 8px}\n#oihana-quiz .oq-path{border:2px solid var(--ink);border-radius:14px;padding:18px 20px;background:var(--vanilla)}\n#oihana-quiz .oq-path-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px}\n#oihana-quiz .oq-path-head h4{margin:0;font-size:20px;font-weight:800}\n#oihana-quiz .oq-path-icon{font-size:24px;line-height:1}\n#oihana-quiz .oq-path p{margin:0 0 12px;font-size:15px}\n#oihana-quiz .oq-path-courses{display:flex;flex-wrap:wrap;gap:8px}\n#oihana-quiz .oq-path-courses a,#oihana-quiz .oq-path-courses span{font-size:13px;font-weight:700;background:var(--white);border:1.5px solid var(--ink);border-radius:8px;padding:4px 10px;color:var(--ink);text-decoration:none}\n#oihana-quiz .oq-path-courses a:hover{background:var(--lime)}\n#oihana-quiz .oq-pathname{font-size:12px;font-weight:700;opacity:.75}\n#oihana-quiz .oq-research{margin-top:30px;border:2px dashed var(--ink);border-radius:14px;padding:18px 20px;background:var(--white)}\n#oihana-quiz .oq-research h4{margin:0 0 6px;font-size:17px;font-weight:800}\n#oihana-quiz .oq-research p{margin:0 0 8px;font-size:15px}\n#oihana-quiz .oq-research p:last-child{margin:0}\n#oihana-quiz .oq-research a{color:var(--I);font-weight:700}\n#oihana-quiz .oq-opt{background:var(--white);border:2px solid var(--ink);border-radius:14px;padding:16px 6px;font-size:14px;line-height:1.2;text-align:center;color:var(--ink);font-weight:700;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:3px 3px 0 var(--ink);transition:transform .08s,background .15s}\n#oihana-quiz .oq-opt b{font-size:28px;line-height:1}\n#oihana-quiz .oq-opt:hover{background:var(--vanilla)}\n#oihana-quiz .oq-opt.oq-sel{background:var(--lime)}\n#oihana-quiz .oq-nav{display:flex;justify-content:space-between;margin-top:22px}\n#oihana-quiz .oq-link{background:none;border:0;color:var(--ink);font-weight:600;text-decoration:underline;padding:6px 0;font-size:15px}\n#oihana-quiz .oq-link[disabled]{opacity:.3;cursor:default}\n/* results */\n#oihana-quiz .oq-types{display:grid;gap:10px;margin:18px 0 8px}\n#oihana-quiz .oq-row{display:grid;grid-template-columns:120px 1fr 34px;align-items:center;gap:10px;font-size:14px;font-weight:700}\n#oihana-quiz .oq-bar{height:16px;border:1.5px solid var(--ink);border-radius:6px;background:var(--cloud);overflow:hidden}\n#oihana-quiz .oq-bar i{display:block;height:100%}\n#oihana-quiz .oq-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 30px}\n#oihana-quiz .oq-type{border:2px solid var(--ink);border-radius:14px;padding:16px 18px;background:var(--vanilla)}\n#oihana-quiz .oq-type .oq-chip{display:inline-block;border:1.5px solid var(--ink);border-radius:8px;padding:2px 10px;font-weight:800;font-size:13px;margin-bottom:8px}\n#oihana-quiz .oq-type p{margin:0;font-size:15px}\n#oihana-quiz .oq-section{font-weight:900;font-size:22px;margin:30px 0 4px}\n#oihana-quiz .oq-courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:16px}\n#oihana-quiz .oq-course{border:2px solid var(--ink);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:var(--white)}\n#oihana-quiz .oq-course-top{padding:14px 16px 12px;border-bottom:2px solid var(--ink);position:relative}\n#oihana-quiz .oq-course-top h4{margin:0;font-size:19px;font-weight:800;line-height:1.2;padding-right:4px}\n#oihana-quiz .oq-match{display:inline-block;margin-top:8px;background:var(--white);border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800}\n#oihana-quiz .oq-course-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}\n#oihana-quiz .oq-course-body p{margin:0;font-size:15px}\n#oihana-quiz .oq-mentor{font-size:13px;font-style:italic;opacity:.8}\n#oihana-quiz .oq-tags{display:flex;flex-wrap:wrap;gap:6px}\n#oihana-quiz .oq-tag{font-size:11px;font-weight:800;border:1.5px solid var(--ink);border-radius:6px;padding:1px 7px}\n#oihana-quiz .oq-course .oq-btn{margin-top:auto;padding:10px 16px;font-size:15px;align-self:flex-start}\n#oihana-quiz .oq-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}\n#oihana-quiz .oq-note{font-size:13px;opacity:.7;margin-top:22px}\n#oihana-quiz .oq-loading{padding:40px;text-align:center;font-weight:600}\n@media (max-width:560px){\n  #oihana-quiz .oq-body{padding:24px 18px 28px}\n  #oihana-quiz .oq-opts{grid-template-columns:1fr;gap:8px}\n  #oihana-quiz .oq-opt{flex-direction:row;justify-content:flex-start;gap:12px;padding:12px 14px;font-size:15px;text-align:left}\n  #oihana-quiz .oq-scale-ends{display:none}\n  #oihana-quiz .oq-row{grid-template-columns:96px 1fr 28px;font-size:13px}\n  #oihana-quiz .oq-brand small{display:none}\n  #oihana-quiz .oq-head{padding:12px 16px}\n}\n@media (prefers-reduced-motion:reduce){#oihana-quiz *{transition:none!important}}\n";
+  st.textContent="\n#oihana-quiz{\n  --ink:#231e2a; --white:#ffffff; --vanilla:#fffae8; --lime:#c9d96e;\n  --cloud:#eeeeee; --fog:#ccd9e5;\n  --R:#5cc1ee; --I:#375ba6; --A:#ef5da8; --S:#2ecc71; --E:#ff914d; --C:#fddf66;\n  font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;\n  color:var(--ink); line-height:1.5; max-width:1100px; margin:0 auto; padding:0 6px 6px 0;\n  -webkit-font-smoothing:antialiased;\n}\n#oihana-quiz *,#oihana-quiz *::before,#oihana-quiz *::after{box-sizing:border-box}\n#oihana-quiz button{font-family:inherit;cursor:pointer}\n#oihana-quiz .oq-card{background:var(--white);border:2px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 var(--ink)}\n/* header */\n#oihana-quiz .oq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--lime);color:var(--ink);padding:14px 22px;border-bottom:2px solid var(--ink)}\n#oihana-quiz .oq-vals{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}\n#oihana-quiz .oq-val{display:flex;align-items:center;gap:12px;text-align:left;background:var(--white);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;font-size:15px;font-weight:700;color:var(--ink);box-shadow:3px 3px 0 var(--ink);line-height:1.3}\n#oihana-quiz .oq-val:hover{background:var(--vanilla)}\n#oihana-quiz .oq-val.oq-sel{background:var(--lime)}\n#oihana-quiz .oq-val[disabled]{opacity:.45;cursor:default}\n#oihana-quiz .oq-val-icon{font-size:24px;line-height:1}\n#oihana-quiz .oq-btn[disabled]{opacity:.45;cursor:default;transform:none}\n#oihana-quiz .oq-picked{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}\n#oihana-quiz .oq-notes{list-style:none;margin:0;padding:10px 12px;background:var(--vanilla);border:1.5px solid var(--ink);border-radius:10px;font-size:13px;line-height:1.4;display:grid;gap:4px}\n#oihana-quiz .oq-title{font-size:14px;font-weight:800;letter-spacing:.08em}\n#oihana-quiz .oq-explore{margin-top:14px;padding:10px 18px;font-size:15px}\n#oihana-quiz .oq-brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.08em;font-size:20px}\n#oihana-quiz .oq-brand small{font-weight:500;letter-spacing:.08em;font-size:11px;opacity:.85;border-left:1px solid rgba(255,255,255,.4);padding-left:10px;line-height:1.25}\n#oihana-quiz .oq-head .oq-step{font-size:13px;font-weight:700;color:var(--ink);white-space:nowrap}\n/* grid motif */\n#oihana-quiz .oq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(28px,1fr));border-bottom:2px solid var(--ink);background:var(--white)}\n#oihana-quiz .oq-grid span{aspect-ratio:1;border-right:1px solid #d5d5d5;border-bottom:1px solid #d5d5d5}\n#oihana-quiz .oq-body{padding:32px 28px 36px;background:var(--white)}\n#oihana-quiz h2{font-weight:900;font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}\n#oihana-quiz h3{font-weight:800;font-size:20px;margin:0 0 6px}\n#oihana-quiz .oq-serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif}\n#oihana-quiz p{margin:0 0 14px}\n#oihana-quiz .oq-lede{font-size:18px;max-width:60ch}\n#oihana-quiz .oq-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}\n#oihana-quiz .oq-pill{display:inline-flex;align-items:center;gap:6px;background:var(--vanilla);border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}\n#oihana-quiz .oq-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--lime);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:14px 26px;font-size:17px;font-weight:800;box-shadow:3px 3px 0 var(--ink);transition:transform .08s,box-shadow .08s;text-decoration:none}\n#oihana-quiz .oq-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}\n#oihana-quiz .oq-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}\n#oihana-quiz .oq-btn.oq-ghost{background:var(--white)}\n#oihana-quiz .oq-btn:focus-visible,#oihana-quiz .oq-opt:focus-visible{outline:3px solid var(--I);outline-offset:3px}\n/* progress */\n#oihana-quiz .oq-progress{height:10px;background:var(--cloud);border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;margin-bottom:30px}\n#oihana-quiz .oq-progress i{display:block;height:100%;background:var(--lime);transition:width .25s ease}\n#oihana-quiz .oq-q-label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.65;margin-bottom:8px}\n#oihana-quiz .oq-q{font-size:clamp(22px,4vw,30px);font-weight:800;line-height:1.25;min-height:2.6em;margin-bottom:26px}\n#oihana-quiz .oq-opts{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}\n#oihana-quiz .oq-scale-ends{display:flex;justify-content:space-between;font-size:12px;font-weight:700;opacity:.6;margin-top:8px}\n#oihana-quiz .oq-dot{width:22px;height:22px;border:2px solid var(--ink);border-radius:50%;background:var(--white)}\n#oihana-quiz .oq-opt.oq-sel .oq-dot{background:var(--ink)}\n#oihana-quiz .oq-logo{height:34px;width:auto;display:block}\n#oihana-quiz .oq-paths{display:grid;gap:14px;margin:16px 0 8px}\n#oihana-quiz .oq-path{border:2px solid var(--ink);border-radius:14px;padding:18px 20px;background:var(--vanilla)}\n#oihana-quiz .oq-path-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px}\n#oihana-quiz .oq-path-head h4{margin:0;font-size:20px;font-weight:800}\n#oihana-quiz .oq-path-icon{font-size:24px;line-height:1}\n#oihana-quiz .oq-path p{margin:0 0 12px;font-size:15px}\n#oihana-quiz .oq-path-courses{display:flex;flex-wrap:wrap;gap:8px}\n#oihana-quiz .oq-path-courses a,#oihana-quiz .oq-path-courses span{font-size:13px;font-weight:700;background:var(--white);border:1.5px solid var(--ink);border-radius:8px;padding:4px 10px;color:var(--ink);text-decoration:none}\n#oihana-quiz .oq-path-courses a:hover{background:var(--lime)}\n#oihana-quiz .oq-pathname{font-size:12px;font-weight:700;opacity:.75}\n#oihana-quiz .oq-research{margin-top:30px;border:2px dashed var(--ink);border-radius:14px;padding:18px 20px;background:var(--white)}\n#oihana-quiz .oq-research h4{margin:0 0 6px;font-size:17px;font-weight:800}\n#oihana-quiz .oq-research p{margin:0 0 8px;font-size:15px}\n#oihana-quiz .oq-research p:last-child{margin:0}\n#oihana-quiz .oq-research a{color:var(--I);font-weight:700}\n#oihana-quiz .oq-opt{background:var(--white);border:2px solid var(--ink);border-radius:14px;padding:16px 6px;font-size:14px;line-height:1.2;text-align:center;color:var(--ink);font-weight:700;display:flex;flex-direction:column;align-items:center;gap:6px;box-shadow:3px 3px 0 var(--ink);transition:transform .08s,background .15s}\n#oihana-quiz .oq-opt b{font-size:28px;line-height:1}\n#oihana-quiz .oq-opt:hover{background:var(--vanilla)}\n#oihana-quiz .oq-opt.oq-sel{background:var(--lime)}\n#oihana-quiz .oq-nav{display:flex;justify-content:space-between;margin-top:22px}\n#oihana-quiz .oq-link{background:none;border:0;color:var(--ink);font-weight:600;text-decoration:underline;padding:6px 0;font-size:15px}\n#oihana-quiz .oq-link[disabled]{opacity:.3;cursor:default}\n/* results */\n#oihana-quiz .oq-types{display:grid;gap:10px;margin:18px 0 8px}\n#oihana-quiz .oq-row{display:grid;grid-template-columns:120px 1fr 34px;align-items:center;gap:10px;font-size:14px;font-weight:700}\n#oihana-quiz .oq-bar{height:16px;border:1.5px solid var(--ink);border-radius:6px;background:var(--cloud);overflow:hidden}\n#oihana-quiz .oq-bar i{display:block;height:100%}\n#oihana-quiz .oq-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0 30px}\n#oihana-quiz .oq-type{border:2px solid var(--ink);border-radius:14px;padding:16px 18px;background:var(--vanilla)}\n#oihana-quiz .oq-type .oq-chip{display:inline-block;border:1.5px solid var(--ink);border-radius:8px;padding:2px 10px;font-weight:800;font-size:13px;margin-bottom:8px}\n#oihana-quiz .oq-type p{margin:0;font-size:15px}\n#oihana-quiz .oq-section{font-weight:900;font-size:22px;margin:30px 0 4px}\n#oihana-quiz .oq-courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:16px}\n#oihana-quiz .oq-course{border:2px solid var(--ink);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:var(--white)}\n#oihana-quiz .oq-course-top{padding:14px 16px 12px;border-bottom:2px solid var(--ink);position:relative}\n#oihana-quiz .oq-course-top h4{margin:0;font-size:19px;font-weight:800;line-height:1.2;padding-right:4px}\n#oihana-quiz .oq-match{display:inline-block;margin-top:8px;background:var(--white);border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800}\n#oihana-quiz .oq-course-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}\n#oihana-quiz .oq-course-body p{margin:0;font-size:15px}\n#oihana-quiz .oq-mentor{font-size:13px;font-style:italic;opacity:.8}\n#oihana-quiz .oq-tags{display:flex;flex-wrap:wrap;gap:6px}\n#oihana-quiz .oq-tag{font-size:11px;font-weight:800;border:1.5px solid var(--ink);border-radius:6px;padding:1px 7px}\n#oihana-quiz .oq-course .oq-btn{margin-top:auto;padding:10px 16px;font-size:15px;align-self:flex-start}\n#oihana-quiz .oq-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}\n#oihana-quiz .oq-note{font-size:13px;opacity:.7;margin-top:22px}\n#oihana-quiz .oq-loading{padding:40px;text-align:center;font-weight:600}\n@media (max-width:560px){\n  #oihana-quiz .oq-body{padding:24px 18px 28px}\n  #oihana-quiz .oq-opts{grid-template-columns:1fr;gap:8px}\n  #oihana-quiz .oq-vals{grid-template-columns:1fr}\n  #oihana-quiz .oq-opt{flex-direction:row;justify-content:flex-start;gap:12px;padding:12px 14px;font-size:15px;text-align:left}\n  #oihana-quiz .oq-scale-ends{display:none}\n  #oihana-quiz .oq-row{grid-template-columns:96px 1fr 28px;font-size:13px}\n  #oihana-quiz .oq-brand small{display:none}\n  #oihana-quiz .oq-head{padding:12px 16px}\n}\n@media (prefers-reduced-motion:reduce){#oihana-quiz *{transition:none!important}}\n";
   document.head.appendChild(st);
 })();
 (function(){
@@ -108,6 +108,39 @@ var PATHWAYS = {
   "Transportation Services":{icon:"🚚",desc:"Careers that move people and goods across our islands, by land, sea, and air.",link:LIB+"1453030"}
 };
 
+/* "What matters most to you?" — work values, based on the O*NET Work Importance Profiler
+   (Achievement, Working Conditions, Recognition, Relationships, Support, Independence) plus training time.
+   Each value reads one tag column on the course list. score(): +1 fits, 0 neutral, -1 clashes. */
+function tg(c,k){return (c.tags&&c.tags[k])||"";}
+var VALUES = [
+  {id:"steady", icon:"💵", label:"A steady paycheck and job security",
+    score:function(c){var v=tg(c,"paycheck");return v==="steady"?1:v==="varies"?-1:0;},
+    note:function(c){var v=tg(c,"paycheck");return v==="steady"?"✓ Steady paycheck: most people work for an employer":v==="varies"?"⚠ Income can go up and down: many are self-employed or paid by project":v==="depends"?"• Can be a steady job or freelance work":"";}},
+  {id:"income", icon:"📈", label:"Earning a high income",
+    score:function(c){var v=tg(c,"pay");return v==="higher"?1:v==="lower"?-1:0;},
+    note:function(c){var v=tg(c,"pay");return v==="higher"?"✓ Higher pay range in Hawaiʻi":v==="middle"?"• Middle pay range in Hawaiʻi":v==="lower"?(tg(c,"growth")==="high"?"• Starts in a lower pay range, with clear steps to earn more":"• Lower pay range in Hawaiʻi"):"";}},
+  {id:"schedule", icon:"⏰", label:"A predictable schedule and time for life outside work",
+    score:function(c){var v=tg(c,"schedule");return v==="regular"?1:(v==="shifts"||v==="long")?-1:0;},
+    note:function(c){var v=tg(c,"schedule");return v==="regular"?"✓ Mostly regular daytime hours":v==="shifts"?"⚠ Nights, weekends or long shifts are common":v==="long"?"⚠ Hours can be long or change week to week":"";}},
+  {id:"boss", icon:"🧭", label:"Being my own boss",
+    score:function(c){var v=tg(c,"boss");return v==="high"?1:v==="low"?-1:0;},
+    note:function(c){var v=tg(c,"boss");return v==="high"?"✓ Lots of independence; many run their own business":v==="low"?"• Usually part of a team with set procedures":"• Some independence in day-to-day work";}},
+  {id:"help", icon:"🤝", label:"Helping people and my community",
+    score:function(c){return tg(c,"helping")==="high"?1:0;},
+    note:function(c){return tg(c,"helping")==="high"?"✓ Helping people is a big part of the job":"";}},
+  {id:"achieve", icon:"🏆", label:"Using my skills and seeing real results",
+    score:function(){return 0;}, note:function(){return "";}},
+  {id:"grow", icon:"⭐", label:"Room to grow, get promoted or be recognized",
+    score:function(c){return tg(c,"growth")==="high"?1:0;},
+    note:function(c){return tg(c,"growth")==="high"?"✓ Clear path to move up and earn more":"";}},
+  {id:"quick", icon:"🎓", label:"Starting to work quickly, with less schooling",
+    score:function(c){var v=tg(c,"training");return v==="short"?1:v==="long"?-1:0;},
+    note:function(c){var v=tg(c,"training");return v==="short"?"✓ You can start after a short program (under a year)":v==="medium"?"• About 1–3 years of training":v==="long"?"• Usually takes 4+ years of school":"";}}
+];
+var VALUE_WEIGHT = 0.12;   /* values can move a course's match up or down by at most 12% */
+var MAX_VALUES = 3;
+var picks = [];
+
 var root = document.getElementById("oihana-quiz");
 /* A sheet link on the Thinkific snippet (data-sheet="...") overrides the setting above */
 if(root && root.getAttribute("data-sheet")) SETTINGS.SHEET_CSV_URL = root.getAttribute("data-sheet").trim();
@@ -139,12 +172,15 @@ function toCourses(csvText){
   var head=rows[0].map(function(h){return h.trim().toLowerCase();});
   function col(name){return head.indexOf(name);}
   var ci={order:col("order"),name:col("course"),status:col("status"),mentor:col("mentor"),
-          codes:col("interest codes"),path:col("career pathway"),desc:col("description"),link:col("thinkific link")};
+          codes:col("interest codes"),path:col("career pathway"),desc:col("description"),link:col("thinkific link"),
+          pay:col("pay"),paycheck:col("paycheck"),schedule:col("schedule"),training:col("training"),boss:col("own boss"),helping:col("helping"),growth:col("growth")};
   return rows.slice(1).map(function(r){
     function g(k){return ci[k]>-1&&r[ci[k]]!=null?r[ci[k]].trim():"";}
+    function t1(k){return g(k).toLowerCase().split(/[^a-z]+/)[0]||"";}
     var codes=g("codes").toUpperCase().split(/[^RIASEC]+/).filter(Boolean);
     return {order:parseFloat(g("order"))||999,name:g("name"),status:g("status").toLowerCase(),
-            mentor:g("mentor"),codes:codes,paths:g("path").split(";").map(function(p){return p.trim();}).filter(Boolean),desc:g("desc"),link:g("link")};
+            mentor:g("mentor"),codes:codes,paths:g("path").split(";").map(function(p){return p.trim();}).filter(Boolean),desc:g("desc"),link:g("link"),
+            tags:{pay:t1("pay"),paycheck:t1("paycheck"),schedule:t1("schedule"),training:t1("training"),boss:t1("boss"),helping:t1("helping"),growth:t1("growth")}};
   }).filter(function(c){return c.name && c.status==="live" && c.codes.length;});
 }
 function grid(){
@@ -167,7 +203,7 @@ function scrollTop(){var r=root.getBoundingClientRect(); if(r.top<0) window.scro
 function showIntro(){
   root.innerHTML=frame("",
     '<h2>Find careers that fit <em class="oq-serif" style="font-weight:600">you</em>, right here at home.</h2>'+
-    '<p class="oq-lede">Answer '+QUESTIONS.length+' quick questions about what you enjoy. We\'ll show you which ʻOihana career courses match your interests best.</p>'+
+    '<p class="oq-lede">Answer '+QUESTIONS.length+' quick questions about what you enjoy, then pick what matters most to you in a job. We\'ll show you which ʻOihana career courses match you best.</p>'+
     '<div class="oq-meta"><span class="oq-pill">⏱ About 5 minutes</span><span class="oq-pill">✅ No right or wrong answers</span><span class="oq-pill">📚 '+courses.length+' career courses</span></div>'+
     '<div class="oq-research" style="margin:0 0 26px"><h4>🔎 Heads up</h4><p>This assessment only matches you with careers that ʻOihana currently has courses for, and there are many more careers that fit your interests! Use your results as a starting point for your own research.</p></div>'+
     '<button class="oq-btn" data-act="start">Let\'s go →</button>'+
@@ -185,6 +221,27 @@ function showQuestion(){
     '<div class="oq-nav"><button class="oq-link" data-act="back"'+(current===0?' disabled':'')+'>← Back</button>'+
     (answers[current]!=null?'<button class="oq-link" data-act="next">Next →</button>':'<span></span>')+'</div>');
 }
+var FRAMING="What matters to you can change. These notes are here to help you plan, not to rule anything out.";
+function showValues(){
+  var full=picks.length>=MAX_VALUES;
+  var opts=VALUES.map(function(v){
+    var on=picks.indexOf(v.id)>-1;
+    return '<button class="oq-val'+(on?' oq-sel':'')+'" data-act="pick" data-id="'+v.id+'" aria-pressed="'+on+'"'+(!on&&full?' disabled':'')+'><span class="oq-val-icon">'+v.icon+'</span><span>'+esc(v.label)+'</span></button>';
+  }).join("");
+  root.innerHTML=frame("Last step",
+    '<div class="oq-progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><i style="width:100%"></i></div>'+
+    '<div class="oq-q-label">Last step</div><div class="oq-q">What matters most to you in a job? Pick up to 3.</div>'+
+    '<div class="oq-vals" role="group" aria-label="Pick up to 3">'+opts+'</div>'+
+    '<p class="oq-note" style="margin-top:14px"><em>'+FRAMING+'</em></p>'+
+    '<div class="oq-actions" style="margin-top:18px;align-items:center"><button class="oq-btn" data-act="results"'+(picks.length?'':' disabled')+'>See my results →</button>'+
+    '<span style="font-weight:700">'+picks.length+' of '+MAX_VALUES+' picked</span></div>'+
+    '<div class="oq-nav"><button class="oq-link" data-act="vback">← Back</button><button class="oq-link" data-act="skipvalues">Skip this step</button></div>');
+}
+function valueFit(c){
+  if(!picks.length) return 0;
+  var tot=0; picks.forEach(function(id){ VALUES.forEach(function(v){ if(v.id===id) tot+=v.score(c); }); });
+  return tot/picks.length;
+}
 function score(){
   var s={},max={};
   TYPE_ORDER.forEach(function(t){s[t]=0;max[t]=0;});
@@ -197,7 +254,8 @@ function score(){
 function rankCourses(norm){
   return courses.map(function(c){
     var a=norm[c.codes[0]]||0, b=c.codes[1]?(norm[c.codes[1]]||0):a, t=c.codes[2]?(norm[c.codes[2]]||0):0;
-    return {c:c,m:(3*a+2*b)/5,tb:t};
+    var base=(3*a+2*b)/5, fit=valueFit(c);
+    return {c:c,m:Math.min(1,base*(1+VALUE_WEIGHT*fit)),base:base,fit:fit,tb:t};
   }).sort(function(a,b){return (b.m-a.m)||(b.tb-a.tb)||(a.c.order-b.c.order);});
 }
 /* Top matches: one course led by each of the student's top interest types, then the best of the
@@ -232,11 +290,15 @@ function pathCard(p){
     (info.link?'<a class="oq-btn oq-explore" href="'+esc(info.link)+'" target="_top">Explore courses in this pathway →</a>':'')+'</div>';
 }
 function matchLabel(m){return m>=.7?"⭐ Strong match":m>=.45?"Good match":"Worth exploring";}
+function courseNotes(c){
+  var lines=[]; picks.forEach(function(id){ VALUES.forEach(function(v){ if(v.id===id){ var n=v.note(c); if(n) lines.push(n); } }); });
+  return lines.length?'<ul class="oq-notes">'+lines.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul>':'';
+}
 function courseCard(x){
   var c=x.c, t=TYPES[c.codes[0]], link=c.link||SETTINGS.DEFAULT_COURSE_LINK;
   return '<div class="oq-course"><div class="oq-course-top" style="background:'+t.color+';'+(c.codes[0]==="I"?'color:#fff':'')+'">'+
     '<h4>'+esc(c.name)+'</h4><span class="oq-match" style="color:var(--ink)">'+matchLabel(x.m)+'</span></div>'+
-    '<div class="oq-course-body"><p>'+esc(c.desc)+'</p>'+
+    '<div class="oq-course-body"><p>'+esc(c.desc)+'</p>'+courseNotes(c)+
     (c.paths.length?'<div class="oq-pathname">'+c.paths.map(function(p){return (PATHWAYS[p]?PATHWAYS[p].icon+' ':'')+esc(p);}).join(' · ')+'</div>':'')+
     (c.mentor?'<div class="oq-mentor">Learn from '+esc(c.mentor)+'</div>':'')+
     '<div class="oq-tags">'+c.codes.map(function(k){return '<span class="oq-tag" style="background:'+TYPES[k].color+(k==="I"?';color:#fff':'')+'">'+TYPES[k].name+'</span>';}).join("")+'</div>'+
@@ -263,6 +325,11 @@ function showResults(showAll){
     '<p class="oq-lede">Here\'s what you\'re into, and the ʻOihana courses that match it best.</p>'+
     '<div class="oq-top">'+tops+'</div>'+
     '<h3>Your interest mix</h3><div class="oq-types">'+bars+'</div>'+
+    (picks.length?'<h3 style="margin-top:26px">What matters most to you</h3><div class="oq-picked">'+
+      picks.map(function(id){var v=VALUES.filter(function(x){return x.id===id;})[0];return '<span class="oq-pill">'+v.icon+' '+esc(v.label)+'</span>';}).join("")+'</div>'+
+      '<p style="margin:10px 0 0;opacity:.8">Your matches below take these into account, and each course shows how it lines up.'+
+      (picks.indexOf("achieve")>-1?' Every career on this list lets you build real skills and see the results of your work.':'')+'</p>'+
+      '<p class="oq-note" style="margin-top:6px"><em>'+FRAMING+'</em></p>':'')+
     (paths.length?'<div class="oq-section">Your best-match career pathways</div>'+
       '<p style="margin:0;opacity:.75">Career pathways group careers that share similar interests and skills.</p>'+
       '<div class="oq-paths">'+paths.map(pathCard).join("")+'</div>':'')+
@@ -289,14 +356,20 @@ root.addEventListener("click",function(e){
   if(b.hasAttribute("data-val")){
     answers[current]=+b.getAttribute("data-val");
     b.classList.add("oq-sel");
-    setTimeout(function(){ if(current<QUESTIONS.length-1){current++;showQuestion();} else {showResults(false);scrollTop();} },180);
+    setTimeout(function(){ if(current<QUESTIONS.length-1){current++;showQuestion();} else {showValues();scrollTop();} },180);
     return;
   }
-  if(act==="start"){current=0;answers=[];showQuestion();scrollTop();}
+  if(act==="start"){current=0;answers=[];picks=[];showQuestion();scrollTop();}
   else if(act==="back"&&current>0){current--;showQuestion();}
-  else if(act==="next"){ if(current<QUESTIONS.length-1){current++;showQuestion();} else showResults(false); }
+  else if(act==="next"){ if(current<QUESTIONS.length-1){current++;showQuestion();} else showValues(); }
+  else if(act==="pick"){ var id=b.getAttribute("data-id"), i=picks.indexOf(id);
+    if(i>-1) picks.splice(i,1); else if(picks.length<MAX_VALUES) picks.push(id);
+    showValues(); }
+  else if(act==="vback"){ current=QUESTIONS.length-1; showQuestion(); }
+  else if(act==="results"){ showResults(false); scrollTop(); }
+  else if(act==="skipvalues"){ picks=[]; showResults(false); scrollTop(); }
   else if(act==="all"){showResults(true);}
-  else if(act==="restart"){answers=[];current=0;showIntro();scrollTop();}
+  else if(act==="restart"){answers=[];picks=[];current=0;showIntro();scrollTop();}
 });
 
 /* ---------- load courses ---------- */
@@ -333,30 +406,30 @@ Promise.all([loadCourses(),loadPathways()]).then(showIntro);
    Only used if the Google Sheet link above is empty or can't load.
    Same columns as the Master Course List sheet. */
 function backupCSV(){ return [
-    "Order,Course,Status,Mentor,Interest Codes,Career Pathway,Description,Thinkific Link",
-    "1,Pharmacy Technician,Live,Noelle Aiono,\"C,I,S\",Health Services,Prepare medications with pharmacists and keep patients safe.,https://oihana.thinkific.com/courses/pharmacy-technician",
-    "2,Hospital Aide,Live,Shanadee Kekauoha,\"S,R\",Health Services,Support nurses and patients with everyday hospital care.,https://oihana.thinkific.com/courses/hospital-aide",
-    "3,General Contractor,Live,Nick Tang,\"R,E,C\",Building and Construction,Lead crews and run building projects from plans to finish.,https://oihana.thinkific.com/courses/general-contractor",
-    "4,Entrepreneur,Live,Tiana Gamble,\"E,A,C\",\"Business Management, Finance, and Marketing\",Turn your idea into your own business.,https://oihana.thinkific.com/courses/entrepreneur",
-    "5,Graphic Designer,Live,Scott Naʻauao,\"A,E\",\"Cultural Arts, Media, and Entertainment; Business Management, Finance, and Marketing\",\"Create logos, posters, and digital designs.\",https://oihana.thinkific.com/courses/graphic-designer",
-    "6,Commercial Driver,Live,Alapaʻi Andrews,\"R,C\",Transportation Services,Drive the trucks that move goods across our islands.,https://oihana.thinkific.com/courses/commercial-driver",
-    "7,Culinary Chef,Live,Jason Peel,\"A,R,E\",\"Hospitality, Tourism, and Recreation; Agriculture, Food, and Natural Resources\",Lead a kitchen and share Hawaiʻi's flavors through food.,https://oihana.thinkific.com/courses/culinary-chef",
-    "8,Documentary Filmmaker,Live,Kolby Moser,\"A,E\",\"Cultural Arts, Media, and Entertainment\",\"Tell stories on screen, from idea to final edit.\",https://oihana.thinkific.com/courses/documentary-filmmaker",
-    "9,Licensed Practical Nurse (LPN),Live,Nathalie Badua,\"S,R,C\",Health Services,Give hands-on nursing care alongside doctors and RNs.,https://oihana.thinkific.com/courses/licensed-practical-nurse",
-    "10,Fashion Designer,Live,Alexis Akiona,\"A,E\",\"Cultural Arts, Media, and Entertainment; Business Management, Finance, and Marketing\",Design clothing from first sketch to finished piece.,https://oihana.thinkific.com/courses/fashion-designer",
-    "11,Phlebotomist,Live,Seth Manning,\"R,S,C\",Health Services,Draw blood for tests while keeping patients at ease.,https://oihana.thinkific.com/courses/phlebotomist",
-    "12,Certified Nurse Aide (CNA),Live,Vailima Mateaki,\"S,R\",Health Services,Help patients with daily care. A great first step into healthcare.,https://oihana.thinkific.com/courses/cna",
-    "13,Solar Construction Manager,Live,Devan Araujo,\"E,R,C\",Building and Construction; Energy,Lead solar projects that power Hawaiʻi with clean energy.,https://oihana.thinkific.com/courses/solar-construction-manager",
-    "14,Radiologic Technologist,Live,Marissa Tomasu,\"R,I,S\",Health Services,Use X-ray and imaging to help doctors see inside the body.,https://oihana.thinkific.com/courses/radiologic-technologist",
-    "15,Dental Hygienist,Live,Karina Gurat,\"S,R,I\",Health Services,Clean teeth and teach patients to keep healthy smiles.,https://oihana.thinkific.com/courses/dental-hygienist",
-    "16,Ocean Engineer,Live,Jeff Kleyner,\"I,R\",Architecture and Engineering,Design technology that works in and around the ocean.,https://oihana.thinkific.com/courses/ocean-engineer",
-    "17,Network Engineer,Live,Davin Yasuda,\"I,C,R\",Information Technology and Digital Transformation; Architecture and Engineering,Build the computer networks that keep Hawaiʻi connected.,https://oihana.thinkific.com/courses/network-engineer",
-    "18,Firefighter,Live,Casen Cluney,\"R,S\",Law and Public Safety,\"Protect lives, homes, and ʻāina in emergencies.\",https://oihana.thinkific.com/courses/firefighter",
-    "19,Executive Producer & TV Host,Live,Kainoa Carlson,\"E,A,S\",\"Cultural Arts, Media, and Entertainment\",Lead TV productions and connect with audiences on camera.,https://oihana.thinkific.com/courses/executive-producer-tv-host",
-    "20,Patient Service Representative,Live,Nathan Melendres,\"S,C,E\",\"Health Services; Business Management, Finance, and Marketing\",\"Welcome patients, schedule visits, and keep clinics running.\",https://oihana.thinkific.com/courses/patient-service-representative",
-    "21,Dentist,Live,Matthew Oishi,\"I,R,S\",Health Services,Diagnose and treat problems with teeth and gums.,https://oihana.thinkific.com/courses/dentist",
-    "22,Interior Designer,Live,Shaolin Low,\"A,E\",\"Cultural Arts, Media, and Entertainment; Architecture and Engineering\",Plan spaces that look great and work well.,https://oihana.thinkific.com/courses/interior-designer",
-    "23,Hotel General Manager,Live,Haʻaheo Zablan,\"E,S,C\",\"Hospitality, Tourism, and Recreation\",Lead a hotel team and share Hawaiʻi with visitors.,https://oihana.thinkific.com/courses/hotel-general-manager",
-    "24,Medical Laboratory Technician,Coming Soon,Keira Sumoba,\"I,R,C\",Health Services,Test samples to find what is making a patient sick.,https://oihana.thinkific.com/courses/medical-laboratory-technician",
+    "Order,Course,Status,Mentor,Interest Codes,Career Pathway,Description,Thinkific Link,Pay,Paycheck,Schedule,Training,Own Boss,Helping,Growth",
+    "1,Pharmacy Technician,Live,Noelle Aiono,\"C,I,S\",Health Services,Prepare medications with pharmacists and keep patients safe.,https://oihana.thinkific.com/courses/pharmacy-technician,Middle,Steady,Shifts,Short,Low,Some,Some",
+    "2,Hospital Aide,Live,Shanadee Kekauoha,\"S,R\",Health Services,Support nurses and patients with everyday hospital care.,https://oihana.thinkific.com/courses/hospital-aide,Lower,Steady,Shifts,Short,Low,High,High",
+    "3,General Contractor,Live,Nick Tang,\"R,E,C\",Building and Construction,Lead crews and run building projects from plans to finish.,https://oihana.thinkific.com/courses/general-contractor,Higher,Varies,Long/flexible,Medium,High,Some,High",
+    "4,Entrepreneur,Live,Tiana Gamble,\"E,A,C\",\"Business Management, Finance, and Marketing\",Turn your idea into your own business.,https://oihana.thinkific.com/courses/entrepreneur,Middle,Varies,Long/flexible,Short,High,Some,High",
+    "5,Graphic Designer,Live,Scott Naʻauao,\"A,E\",\"Cultural Arts, Media, and Entertainment; Business Management, Finance, and Marketing\",\"Create logos, posters, and digital designs.\",https://oihana.thinkific.com/courses/graphic-designer,Middle,Depends,Regular,Short,Some,Some,Some",
+    "6,Commercial Driver,Live,Alapaʻi Andrews,\"R,C\",Transportation Services,Drive the trucks that move goods across our islands.,https://oihana.thinkific.com/courses/commercial-driver,Middle,Depends,Long/flexible,Short,Some,Some,Some",
+    "7,Culinary Chef,Live,Jason Peel,\"A,R,E\",\"Hospitality, Tourism, and Recreation; Agriculture, Food, and Natural Resources\",Lead a kitchen and share Hawaiʻi's flavors through food.,https://oihana.thinkific.com/courses/culinary-chef,Middle,Steady,Shifts,Medium,Some,Some,High",
+    "8,Documentary Filmmaker,Live,Kolby Moser,\"A,E\",\"Cultural Arts, Media, and Entertainment\",\"Tell stories on screen, from idea to final edit.\",https://oihana.thinkific.com/courses/documentary-filmmaker,Middle,Varies,Long/flexible,Short,High,Some,Some",
+    "9,Licensed Practical Nurse (LPN),Live,Nathalie Badua,\"S,R,C\",Health Services,Give hands-on nursing care alongside doctors and RNs.,https://oihana.thinkific.com/courses/licensed-practical-nurse,Middle,Steady,Shifts,Medium,Some,High,High",
+    "10,Fashion Designer,Live,Alexis Akiona,\"A,E\",\"Cultural Arts, Media, and Entertainment; Business Management, Finance, and Marketing\",Design clothing from first sketch to finished piece.,https://oihana.thinkific.com/courses/fashion-designer,Middle,Varies,Long/flexible,Medium,High,Some,Some",
+    "11,Phlebotomist,Live,Seth Manning,\"R,S,C\",Health Services,Draw blood for tests while keeping patients at ease.,https://oihana.thinkific.com/courses/phlebotomist,Lower,Steady,Shifts,Short,Some,High,High",
+    "12,Certified Nurse Aide (CNA),Live,Vailima Mateaki,\"S,R\",Health Services,Help patients with daily care. A great first step into healthcare.,https://oihana.thinkific.com/courses/cna,Lower,Steady,Shifts,Short,Low,High,High",
+    "13,Solar Construction Manager,Live,Devan Araujo,\"E,R,C\",Building and Construction; Energy,Lead solar projects that power Hawaiʻi with clean energy.,https://oihana.thinkific.com/courses/solar-construction-manager,Higher,Steady,Long/flexible,Medium,Some,Some,High",
+    "14,Radiologic Technologist,Live,Marissa Tomasu,\"R,I,S\",Health Services,Use X-ray and imaging to help doctors see inside the body.,https://oihana.thinkific.com/courses/radiologic-technologist,Middle,Steady,Shifts,Medium,Some,Some,High",
+    "15,Dental Hygienist,Live,Karina Gurat,\"S,R,I\",Health Services,Clean teeth and teach patients to keep healthy smiles.,https://oihana.thinkific.com/courses/dental-hygienist,Higher,Steady,Regular,Medium,Some,High,Some",
+    "16,Ocean Engineer,Live,Jeff Kleyner,\"I,R\",Architecture and Engineering,Design technology that works in and around the ocean.,https://oihana.thinkific.com/courses/ocean-engineer,Higher,Steady,Regular,Long,Some,Some,High",
+    "17,Network Engineer,Live,Davin Yasuda,\"I,C,R\",Information Technology and Digital Transformation; Architecture and Engineering,Build the computer networks that keep Hawaiʻi connected.,https://oihana.thinkific.com/courses/network-engineer,Higher,Steady,Regular,Medium,Some,Some,High",
+    "18,Firefighter,Live,Casen Cluney,\"R,S\",Law and Public Safety,\"Protect lives, homes, and ʻāina in emergencies.\",https://oihana.thinkific.com/courses/firefighter,Middle,Steady,Shifts,Short,Low,High,High",
+    "19,Executive Producer & TV Host,Live,Kainoa Carlson,\"E,A,S\",\"Cultural Arts, Media, and Entertainment\",Lead TV productions and connect with audiences on camera.,https://oihana.thinkific.com/courses/executive-producer-tv-host,Middle,Depends,Regular,Long,Some,Some,High",
+    "20,Patient Service Representative,Live,Nathan Melendres,\"S,C,E\",\"Health Services; Business Management, Finance, and Marketing\",\"Welcome patients, schedule visits, and keep clinics running.\",https://oihana.thinkific.com/courses/patient-service-representative,Lower,Steady,Regular,Short,Low,Some,High",
+    "21,Dentist,Live,Matthew Oishi,\"I,R,S\",Health Services,Diagnose and treat problems with teeth and gums.,https://oihana.thinkific.com/courses/dentist,Higher,Steady,Regular,Long,High,High,High",
+    "22,Interior Designer,Live,Shaolin Low,\"A,E\",\"Cultural Arts, Media, and Entertainment; Architecture and Engineering\",Plan spaces that look great and work well.,https://oihana.thinkific.com/courses/interior-designer,Middle,Depends,Regular,Long,Some,Some,High",
+    "23,Hotel General Manager,Live,Haʻaheo Zablan,\"E,S,C\",\"Hospitality, Tourism, and Recreation\",Lead a hotel team and share Hawaiʻi with visitors.,https://oihana.thinkific.com/courses/hotel-general-manager,Higher,Steady,Shifts,Medium,Some,High,High",
+    "24,Medical Laboratory Technician,Coming Soon,Keira Sumoba,\"I,R,C\",Health Services,Test samples to find what is making a patient sick.,https://oihana.thinkific.com/courses/medical-laboratory-technician,Middle,Steady,Shifts,Medium,High,Some,High",
   ].join("\n"); }
 })();
